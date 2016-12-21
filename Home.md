@@ -1,4 +1,4 @@
-(www.bluecollarhunt.com)# **﻿Blue Collar Jobs Portal**
+**﻿Blue Collar Jobs Portal**
 
 Blue Collar Jobs portal is a more socialized web platform for people who are looking for blue collar based jobs. This is going to be a web application which will allow the blue collar candidates to search the jobs based on their interested location.Once the user successfully entered into the portal (Successful Registration), then they can able to search and connect with other candidates who they know from their jobs or personally.Also they can able to share or refer the job descriptions to each other within the portal.
 
